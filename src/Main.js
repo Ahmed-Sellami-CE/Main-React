@@ -8,9 +8,9 @@ import "bootstrap/dist/css/bootstrap.css";
 const Main = () => {
 	return(
 		<React.Fragment>
-			{FullName("Sellami Ahmed")}
+			<FullName />
 			<ProfilPhoto />
-			{Address("sellamiahmed2018@gmail.com")}
+			<Address />
 		</React.Fragment>
 	);
 }
